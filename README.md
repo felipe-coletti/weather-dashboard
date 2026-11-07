@@ -12,14 +12,14 @@ A complete and modular software kit to create your own local weather station, in
 ## Project Structure
 
 ```
-weather-station-kit/
-├── back-end/
+weather-dashboard/
+├── server/
 │   ├── routes/
 │   ├── controllers/
 │   ├── models/
 │   ├── .env.example
 │   └── index.js
-├── front-end/
+├── client/
 │   ├── assets/
 │   ├── config.example.json
 │   └── index.html
