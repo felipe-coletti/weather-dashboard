@@ -1,4 +1,4 @@
-import Weather from '../models/Weather.js'
+import Weather from '../models/WeatherRecord.js'
 
 export async function receiveWeatherData(req, res) {
     try {
