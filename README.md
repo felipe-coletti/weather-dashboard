@@ -41,6 +41,10 @@ python3 -m http.server 5500
 
 Then open <http://localhost:5500>. Any static server works, but opening `index.html` straight from the disk does not: browsers block the request for `config.json`.
 
+## Tests
+
+In `server`, `npm test` checks the API with a simulated database, so MongoDB is not needed.
+
 ## Example API Request from Embedded System
 
 ```http
