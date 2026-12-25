@@ -32,8 +32,7 @@ temp/
 tmp/
 
 # Configs de exemplo
-backend/config.js
-frontend/config.json
+client/config.json
 
 # MongoDB
 dump/
