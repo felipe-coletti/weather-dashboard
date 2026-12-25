@@ -1,3 +1,5 @@
+const updateInterval = 60_000
+
 async function fetchWeatherData() {
 	try {
 		const configResponse = await fetch('config.json')
@@ -65,3 +67,4 @@ function getWeatherIcon(condition) {
 }
 
 fetchWeatherData()
+setInterval(fetchWeatherData, updateInterval)
