@@ -40,7 +40,7 @@ cd weather-dashboard
 ### 2. Backend setup
 
 ```bash
-cd backend
+cd server
 cp .env.example .env
 npm install
 npm run dev
@@ -49,7 +49,7 @@ npm run dev
 ### 3. Frontend setup
 
 ```bash
-cd ../frontend
+cd ../client
 cp config.example.json config.json
 # Edit config.json to set your backend API URL
 # Open index.html in your browser
