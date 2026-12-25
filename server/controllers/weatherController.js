@@ -2,9 +2,10 @@ import Weather from '../models/WeatherRecord.js'
 
 export async function receiveWeatherData(req, res) {
     try {
-        const { temperature, humidity, windSpeed, pressure, location, condition, timestamp } = req.body
+        const { stationId, temperature, humidity, windSpeed, pressure, location, condition, timestamp } = req.body
 
         const weather = new Weather({
+            stationId,
             temperature,
             humidity,
             windSpeed,
