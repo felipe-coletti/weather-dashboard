@@ -1,7 +1,7 @@
 import mongoose from 'mongoose'
 
 const weatherRecordSchema = new mongoose.Schema({
-    stationId: { type: String, required: true },
+    stationId: { type: String },
     location: { type: String },
     condition: { type: String },
     temperature: { type: Number, required: true },

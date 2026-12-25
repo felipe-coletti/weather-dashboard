@@ -1,3 +1,5 @@
+const updateInterval = 60_000
+
 async function fetchWeatherData() {
 	try {
 		const configResponse = await fetch('config.json')
@@ -19,12 +21,12 @@ async function fetchWeatherData() {
 
 		document.getElementById('location').textContent = data.location || 'Local Station'
 		document.getElementById('datetime').textContent = formatDate(data.timestamp)
-		document.getElementById('temperature').textContent = data.temp
+		document.getElementById('temperature').textContent = data.temperature
 		document.getElementById('humidity').textContent = data.humidity
 		document.getElementById('wind-speed').textContent = data.windSpeed
 		document.getElementById('pressure').textContent = data.pressure
 
-		const icon = document.querySelector('.weather-icon')
+		const icon = document.getElementById('weather-icon')
 		icon.src = getWeatherIcon(data.condition)
 		icon.alt = data.condition
 	} catch (error) {
@@ -65,3 +67,4 @@ function getWeatherIcon(condition) {
 }
 
 fetchWeatherData()
+setInterval(fetchWeatherData, updateInterval)
