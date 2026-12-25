@@ -19,6 +19,12 @@ export async function receiveWeatherData(req, res) {
 
         res.status(201).json({ message: 'Data saved successfully' })
     } catch (err) {
+        if (err.name === 'ValidationError') {
+            const message = Object.values(err.errors).map((error) => error.message).join(' ')
+
+            return res.status(400).json({ message })
+        }
+
         res.status(500).json({ message: 'Error saving weather data' })
     }
 }
